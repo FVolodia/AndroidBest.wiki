@@ -4,4 +4,4 @@
 * [Android 16 memory leak](https://medium.com/@v.danylo/android-16-e56c27173ef4#.269bldb1v)
 **RxJava**
 
-test
+keytool -list -v -keystore ~/.android/debug.keystore -alias androiddebugkey -storepass android -keypass android
