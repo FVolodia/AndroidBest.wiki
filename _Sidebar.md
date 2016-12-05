@@ -6,8 +6,6 @@
 
 **RxJava**
 
-keytool -list -v -keystore ~/.android/debug.keystore -alias androiddebugkey -storepass android -keypass android
-
 **Android Best article**
 * [(About) 10 Things You (Probably) Didn’t Know You Could do in Android Studio](https://medium.com/google-developers/about-10-things-you-probably-didn-t-know-you-could-do-in-android-studio-de231071b375#.fwbbilwpi)
 * [Awesome-android](https://snowdream.github.io/awesome-android/)
