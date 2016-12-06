@@ -5,3 +5,7 @@
 2.  **Blurkit-Android**  [links](https://github.com/wonderkiln/blurkit-android)
 
 >  BlurKit is an extraordinarily easy to use utility to get live blurring just like on iOS. Built by Dylan McIntyre.
+
+3. **Android Proguards** [links](https://github.com/yongjhih/android-proguards)
+
+> Use one line to apply almost famous libraries of proguard configurations:
