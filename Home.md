@@ -4,18 +4,8 @@ Welcome to the AndroidBest wiki!
 
 https://adityaladwa.wordpress.com/2016/10/25/offline-first-reactive-android-apps-repository-pattern-mvp-dagger-2-rxjava-contentprovider/
 
-`package co.jakapp.driver.presenter;
 
-import android.os.Handler;
-
-import co.jakapp.driver.activities.interfaces.views.BaseView;
-import co.jakapp.driver.navigator.BaseNavigator;
-import rx.functions.Action0;
-
-/**
- * Created by volodymyr on 9/15/16.
- */
-public abstract class BasePresenter<V extends BaseView, N extends BaseNavigator> {
+`public abstract class BasePresenter<V extends BaseView, N extends BaseNavigator> {
     protected V view;
     protected N navigator;
     protected boolean isFragmentActive = false;
