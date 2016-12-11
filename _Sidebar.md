@@ -19,3 +19,4 @@
 **Android Best article**
 * [(About) 10 Things You (Probably) Didn’t Know You Could do in Android Studio](https://medium.com/google-developers/about-10-things-you-probably-didn-t-know-you-could-do-in-android-studio-de231071b375#.fwbbilwpi)
 * [Custom view Android] (https://medium.com/@romandanylyk96/android-draw-a-custom-view-ef79fe2ff54b#.we1fsgycj)
+* [Configuring Android Studio] (https://medium.com/google-developer-experts/configuring-android-studio-4aa4f54f1153#.kdx1v2gsu)
