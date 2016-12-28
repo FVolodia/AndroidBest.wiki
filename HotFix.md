@@ -16,8 +16,7 @@
 
 
 **4. Drawable 2 side borders**
-
-` <?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
     <item>
         <shape>
@@ -48,4 +47,4 @@
             <corners android:radius="1dp"/>
         </shape>
     </item>
-</layer-list> `
+</layer-list>
