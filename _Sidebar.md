@@ -24,3 +24,6 @@
 * [Custom view full process] (https://medium.com/dualcores-studio/make-an-android-custom-view-publish-and-open-source-99a3d86df228#.khazqqi9g)
 * [Configuring Android Studio] (https://medium.com/google-developer-experts/configuring-android-studio-4aa4f54f1153#.kdx1v2gsu)
 * [Cards such us Duolingvo] (https://github.com/rubensousa/ViewPagerCards/)
+
+**Android design**
+* [Scrolling Behavior for Appbars in Android] (https://android.jlelse.eu/scrolling-behavior-for-appbars-in-android-41aff9c5c468#.uuhd93w9w)
