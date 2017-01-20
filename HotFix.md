@@ -13,3 +13,6 @@
 `git add .` - add all to git
 
 `git tag v1.2.0` - add tag for branch (Don't forget add tag until push)
+
+**4. Percentage for alpha channel**
+
