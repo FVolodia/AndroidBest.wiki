@@ -29,9 +29,7 @@ ext {
     PUBLISH_ARTIFACT_ID = 'example-library-name'
     PUBLISH_VERSION = '1.0.0'
 }
-```
 
-```
 
 android {
     // configs, flavors etc
