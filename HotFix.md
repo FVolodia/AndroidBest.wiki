@@ -22,17 +22,16 @@
 **adding to your library**
 
 ```
-No language indicated, so no syntax highlighting. 
-But let's throw in a <b>tag</b>.
-```
-
-```apply plugin: 'com.android.library'
+apply plugin: 'com.android.library'
 
 ext {
     PUBLISH_GROUP_ID = 'com.blundell'
     PUBLISH_ARTIFACT_ID = 'example-library-name'
     PUBLISH_VERSION = '1.0.0'
 }
+```
+
+```
 
 android {
     // configs, flavors etc
