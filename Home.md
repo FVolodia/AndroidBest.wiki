@@ -5,7 +5,8 @@ Welcome to the AndroidBest wiki!
 https://adityaladwa.wordpress.com/2016/10/25/offline-first-reactive-android-apps-repository-pattern-mvp-dagger-2-rxjava-contentprovider/
 
 
-`public abstract class BasePresenter<V extends BaseView, N extends BaseNavigator> {
+```java
+public abstract class BasePresenter<V extends BaseView, N extends BaseNavigator> {
     protected V view;
     protected N navigator;
     protected boolean isFragmentActive = false;
@@ -61,4 +62,4 @@ https://adityaladwa.wordpress.com/2016/10/25/offline-first-reactive-android-apps
         navigator = null;
     }
 }
-`
+```
