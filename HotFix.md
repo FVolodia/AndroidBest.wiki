@@ -21,6 +21,11 @@
 
 **adding to your library**
 
+```
+No language indicated, so no syntax highlighting. 
+But let's throw in a <b>tag</b>.
+```
+
 ```apply plugin: 'com.android.library'
 
 ext {
