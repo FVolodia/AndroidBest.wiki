@@ -21,7 +21,7 @@
 
 **adding to your library**
 
-> apply plugin: 'com.android.library'
+apply plugin: 'com.android.library'
 
 ext {
     PUBLISH_GROUP_ID = 'com.blundell'
