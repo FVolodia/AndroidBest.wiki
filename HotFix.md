@@ -17,3 +17,30 @@
 **4. Percentage for alpha channel**
 ![](https://github.com/FVolodia/AndroidBest/blob/master/b26be5034bab432fa919c285313c858d.png)
 
+**4. Generation android library for updating on Bintray jCenter** [link libray](https://github.com/blundell/release-android-library)
+
+**adding to your library**
+
+> apply plugin: 'com.android.library'
+
+ext {
+    PUBLISH_GROUP_ID = 'com.blundell'
+    PUBLISH_ARTIFACT_ID = 'example-library-name'
+    PUBLISH_VERSION = '1.0.0'
+}
+
+android {
+    // configs, flavors etc
+}
+
+dependencies {
+    // dependencies
+}
+
+// Copy the file locally and use
+apply from: 'android-release-aar.gradle'
+// or use the remote copy to keep update with latest changes
+apply from: 'https://raw.githubusercontent.com/blundell/release-android-library/master/android-release-aar.gradle'
+
+
+
