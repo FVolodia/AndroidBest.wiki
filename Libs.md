@@ -9,3 +9,7 @@
 3  **Android Proguards** [links](https://github.com/yongjhih/android-proguards)
 
 > Use one line to apply almost famous libraries of proguard configurations:
+
+3  **Android TOAST** [links](https://github.com/GrenderG/Toasty)
+
+> The usual Toast, but with steroids. 
