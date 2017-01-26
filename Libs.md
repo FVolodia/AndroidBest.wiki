@@ -10,6 +10,6 @@
 
 > Use one line to apply almost famous libraries of proguard configurations:
 
-3  **Android TOAST** [links](https://github.com/GrenderG/Toasty)
+4  **Android TOAST** [links](https://github.com/GrenderG/Toasty)
 
 > The usual Toast, but with steroids. 
