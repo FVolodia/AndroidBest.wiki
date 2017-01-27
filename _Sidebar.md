@@ -1,3 +1,6 @@
+**JAVA Gyide**
+* [Java Generics cheat sheet](https://github.com/FVolodia/AndroidBest/blob/master/zt_java_generics_cheatsheet.pdf)
+
 **Android Gyide**
 * [Awesome-android](https://snowdream.github.io/awesome-android/)
 * [Android Examples](https://github.com/nisrulz/android-examples)
