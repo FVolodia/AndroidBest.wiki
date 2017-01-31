@@ -7,6 +7,7 @@
 * [CodePath Android Cliffnotes](https://guides.codepath.com/android)
 * [Google samples android architecture](https://github.com/googlesamples/android-architecture)
 * [Java Design Paterns](https://github.com/iluwatar/java-design-patterns)
+* [Common Design Patterns for Android](https://www.raywenderlich.com/109843/common-design-patterns-for-android?utm_source=Android+Weekly&utm_campaign=4355a5dcbf-AndroidWeekly_242&utm_medium=email&utm_term=0_4eb677ad19-4355a5dcbf-338012337)
 
 
 **Google Maps**
