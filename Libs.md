@@ -13,3 +13,7 @@
 4  **Android TOAST** [links](https://github.com/GrenderG/Toasty)
 
 > The usual Toast, but with steroids. 
+
+5  **SmsVerifyCatcher** [links](https://github.com/stfalcon-studio/SmsVerifyCatcher)
+
+> A library for implementing interception of SMS with a verification code using a few lines of code.
