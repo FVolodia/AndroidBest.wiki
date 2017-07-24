@@ -6,6 +6,10 @@
 
 `keytool -list -v -keystore ~/.android/debug.keystore -alias androiddebugkey -storepass android -keypass android `
 
+**2.1. Generate android release key**
+
+`keytool -list -v -keystore /Users/FVolodia/Documents/AndroidKindGeek/UCapital/YouCapital/youCapitalDev.jks -alias youCapitalDev -storepass youCapitalDev -keypass youCapitalDev `
+
 **3. GIT commands**
 
 `git checkout -b feature_#1234` - create new branch from current
