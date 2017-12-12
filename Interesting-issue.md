@@ -9,3 +9,11 @@
 3  **Simple Splash Screen**  [links](https://android.jlelse.eu/launch-screen-in-android-the-right-way-aca7e8c31f52#.wljfc2npq)
 
 >  Splash screen in Android: The right way. 
+
+4  **Firebase Realtime Database Android Example**  [links](http://www.zoftino.com/firebase-realtime-database-android-example)
+
+>  If your mobile app needs to store data on the cloud, you can use Firebase realtime database in your app.
+
+5  **Firebase Cloud Firestore Database Tutorial Android Example**  [links](http://www.zoftino.com/firebase-cloud-firestore-databse-tutorial-android-example)
+
+>  Firebase’s Firestore database is a NoSQL database hosted on cloud.
