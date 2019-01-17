@@ -10,6 +10,11 @@
 
 `keytool -list -v -keystore /Users/FVolodia/Documents/AndroidKindGeek/UCapital/YouCapital/youCapitalDev.jks -alias youCapitalDev -storepass youCapitalDev -keypass youCapitalDev `
 
+NEW METHOD FOR GENERATE SHA-1
+
+`keytool -exportcert -list -v \
+-alias GTMFutureCloud -keystore /Users/FVolodia/Documents/GTM-projects/FutureCloud/app/key_release.jks `
+
 **2.2. Generate android release HASH key (facebook or linkedin)**
 
 `keytool -exportcert -alias <RELEASE_KEY_ALIAS> -keystore <RELEASE_KEY_PATH> | openssl sha1 -binary | openssl base64 `
